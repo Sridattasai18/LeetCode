@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Sridattasai18/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Sridattasai18/LeetCode/tree/main/0645-set-mismatch/) | Easy |
 | [0812-largest-triangle-area](https://github.com/Sridattasai18/LeetCode/tree/master/0812-largest-triangle-area) |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/Sridattasai18/LeetCode/tree/main/1128-number-of-equivalent-domino-pairs/) | Easy |
 | [1389-create-target-array-in-the-given-order](https://github.com/Sridattasai18/LeetCode/tree/master/1389-create-target-array-in-the-given-order) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Sridattasai18/LeetCode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Sridattasai18/LeetCode/tree/master/2016-maximum-difference-between-increasing-elements) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Sridattasai18/LeetCode/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/Sridattasai18/LeetCode/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Sridattasai18/LeetCode/tree/main/0645-set-mismatch/) | Easy |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/Sridattasai18/LeetCode/tree/main/1128-number-of-equivalent-domino-pairs/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Sridattasai18/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Sridattasai18/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Sridattasai18/LeetCode/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Sridattasai18/LeetCode/tree/master/0169-majority-element) |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/Sridattasai18/LeetCode/tree/main/1128-number-of-equivalent-domino-pairs/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
