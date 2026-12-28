@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Sridattasai18/LeetCode/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Sridattasai18/LeetCode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Sridattasai18/LeetCode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Sridattasai18/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Sridattasai18/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sridattasai18/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Sridattasai18/LeetCode/tree/master/0136-single-number) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/Sridattasai18/LeetCode/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/Sridattasai18/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0089-gray-code](https://github.com/Sridattasai18/LeetCode/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/Sridattasai18/LeetCode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Sridattasai18/LeetCode/tree/main/0231-power-of-two/) | Easy |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Sridattasai18/LeetCode/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/Sridattasai18/LeetCode/tree/main/0078-subsets/) | Medium |
 | [0089-gray-code](https://github.com/Sridattasai18/LeetCode/tree/master/0089-gray-code) |
 ## Binary Search
 | Problem Name | Difficulty |
