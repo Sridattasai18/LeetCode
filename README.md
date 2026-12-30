@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Sridattasai18/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sridattasai18/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/Sridattasai18/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0303-range-sum-query-immutable](https://github.com/Sridattasai18/LeetCode/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0322-coin-change](https://github.com/Sridattasai18/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0477-total-hamming-distance](https://github.com/Sridattasai18/LeetCode/tree/main/0477-total-hamming-distance/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Sridattasai18/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Sridattasai18/LeetCode/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/Sridattasai18/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Sridattasai18/LeetCode/tree/master/3904-smallest-stable-index-ii) |
 ## Trie
@@ -295,4 +297,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/Sridattasai18/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Sridattasai18/LeetCode/tree/main/0303-range-sum-query-immutable/) | Easy |
 <!---LeetCode Topics End-->
